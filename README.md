@@ -1,4 +1,4 @@
- Zenith QR — تولید و خواندن QR کد
+ Zenith QR code
 
 
 
